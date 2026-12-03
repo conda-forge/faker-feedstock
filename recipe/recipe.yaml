@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "40.63.0"
+  version: "40.69.0"
 
 package:
   name: faker
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/faker/faker-${{ version }}.tar.gz
-  sha256: 6c5a09bfb17b3a5fa29f349a2ea86ec5af959df95ec71adc831268adfccc9d62
+  sha256: 1ccba55ab7fcdd47cff18d9e6454130e700b3785c2d4723d66c8180e4883665e
 
 build:
   number: 0
